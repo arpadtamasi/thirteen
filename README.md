@@ -3,7 +3,7 @@
 **A keyboard has 104 keys. When agents do the typing, you need thirteen:
 status, approval, direction.**
 
-An open-source, firmware-agnostic agent macropad: 13 mechanical keys, a
+A source-available, firmware-agnostic agent macropad: 13 mechanical keys, a
 rotary encoder, a joystick, and per-key RGB that shows what your AI agents
 are doing right now — thinking, running, waiting for you, done. Press a key
 to approve. Flick the stick to steer.
@@ -119,4 +119,10 @@ Especially wanted: adapters for other agents, hw-test reports (grep for
 
 ## License
 
-[MIT](LICENSE).
+This project is licensed under the MIT + No Capture License
+(MITNC-1.1).
+
+We support reciprocal access to AI research and development
+capabilities.
+
+See [LICENSE](LICENSE) for the full terms.

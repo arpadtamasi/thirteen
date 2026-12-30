@@ -7,7 +7,7 @@ name = "thirteen-host"
 version = "0.1.0"
 description = "Host daemon for the thirteen agent macropad — serial bridge, LED state engine, agent adapters"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.1"
 requires-python = ">=3.11"
 dependencies = [
     "pyserial-asyncio>=0.6",
@@ -15,7 +15,6 @@ dependencies = [
 keywords = ["macropad", "agent", "serial", "hid", "claude-code"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: System :: Hardware",
